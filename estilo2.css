@@ -1,0 +1,217 @@
+/* estilo base do site (modo escuro) */  
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-image: url(fotos/susteam.jpg);
+        background-repeat: repeat;
+        background-attachment: fixed;
+        color: #e4e4e4;
+    }
+
+
+    /* efeito de escurecimento da imagem de fundo*/
+    body::before { 
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: -1;
+    }
+
+
+    header {  /*cabeçalho do site */
+        background: #19197061;
+        padding: 15px;
+        backdrop-filter: blur(10px);
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    menu ul { /* menu de navegação */
+        flex-wrap: wrap;
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    menu li {
+        background-color: #00bfff77;
+        padding: 10px 15px;
+        border-radius: 5px;
+    }
+
+    menu li:hover {  /*efeito ao colocar mouse em cima do item */
+        background-color: #022b5ea4;
+    }
+
+    menu a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    menu h1 {
+        color: #00bfff;
+        text-align: center;
+        font-family: Arial;
+    }
+
+    section{
+        max-width: 900px; /* limita a largura do conteúdo */
+        margin: 40px auto;
+        padding: 30px;
+        background: rgba(20, 20, 40, 0.9);
+        border-radius: 15px;
+    }
+
+
+    section a {
+        background: #00bfff77;
+        padding: 10px 15px;
+        border-radius: 2px;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        display: flex;
+        justify-content: center;
+    }
+
+
+    section a:hover {
+        background: #022b5ea4;
+    }
+
+
+    table {
+        justify-content: center;
+        margin: auto;
+    }
+
+    td {
+    padding: 5px;
+    }
+
+    img {
+        width: 100%;
+        border-radius: 10px; 
+    }
+
+
+    h1 {
+        color: #00bfff;
+        }
+
+
+/* estilos para telas menores que 600px */
+@media (max-width: 600px) {
+    section {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
+}
+
+
+/* formulário */
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    input, textarea {
+        padding: 10px;
+        border-radius: 8px;
+        border: none;
+        background: #1e1e2f;
+        color: white;
+    }
+
+    button {
+        background: #00bfff77;
+        border: none;
+        padding: 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        color: white;
+    }
+
+    button:hover {
+        background: #022b5ea4;
+    }
+
+/* modo claro!! */
+    .light {
+        background-image: url(fotos/susteam\ -\ Editado\ -\ Editado2.jpg);
+        background-repeat: repeat;
+        color: #000000;
+    
+    }
+
+    .light header {
+        background: #fff5f0ee;
+        box-shadow: 0 0 20px rgba(4, 4, 4, 0.2)
+    }
+
+    .light header h1 {
+        color: #d94a4a;
+    }
+
+    .light section{
+        background: #ffe3d8d0;
+    }
+
+
+    .light section a {
+        background: #ff7a3caa;
+        color: white;
+    }
+
+    .light section a:hover {
+        background: #d94a4a;
+    }
+
+    .light h1 {
+        color: #bd3a3a; 
+    }
+
+    .light menu a {
+        color: #000000;
+    }
+
+    .light button {
+        background: #ff7a3caa;
+        color: white;
+    }
+
+    .light button:hover {
+        background: #d94a4a;
+    }
+
+    .light input, .light textarea {
+        background: #fff5f0;
+        color: #5a1e1e;
+    }
+
+    .light menu li {
+        background-color: #ff7a3caa;
+    }
+    .light menu li:hover {
+        background-color: #d94a4a;
+    }
+
+
+/* transição dos temas */
+*{
+    transition: 0.5s;
+}
